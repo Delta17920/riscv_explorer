@@ -1,0 +1,4 @@
+venv/
+riscv-isa-manual/
+__pycache__/
+*.pyc
